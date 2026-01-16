@@ -1,0 +1,61 @@
+# =============================================
+# Vote-Easy .gitignore
+# =============================================
+
+# IDE and Editor Files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Java / Maven
+backend/spring-boot-app/target/
+backend/spring-boot-app/*.jar
+backend/spring-boot-app/*.war
+backend/spring-boot-app/*.class
+backend/spring-boot-app/.mvn/
+backend/spring-boot-app/mvnw
+backend/spring-boot-app/mvnw.cmd
+
+# Spring Boot
+backend/spring-boot-app/HELP.md
+
+# Python
+analytics/python/__pycache__/
+analytics/python/*.pyc
+analytics/python/*.pyo
+analytics/python/*.pyd
+analytics/python/.Python
+analytics/python/venv/
+analytics/python/env/
+analytics/python/.env
+analytics/python/analytics_output/
+
+# Logs
+*.log
+logs/
+
+# OS Generated Files
+Thumbs.db
+.DS_Store
+
+# Sensitive Information
+*.env
+!.env.example
+application-local.properties
+
+# Database
+*.db
+*.sqlite
+
+# Build Directories
+build/
+dist/
+out/
+
+# Node Modules (if any)
+node_modules/
+package-lock.json
