@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote-Easy - Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-content">
+            <h2>🗳️ Vote-Easy - Admin Dashboard</h2>
+            <div class="nav-right">
+                <span id="adminName"></span>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container dashboard">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('elections')">Elections</button>
+            <button class="tab-btn" onclick="showTab('create-election')">Create Election</button>
+            <button class="tab-btn" onclick="showTab('candidates')">Candidates</button>
+            <button class="tab-btn" onclick="showTab('results')">Results</button>
+        </div>
+
+        <!-- Elections Tab -->
+        <div id="elections-tab" class="tab-content active">
+            <h2>All Elections</h2>
+            <div id="electionsList"></div>
+        </div>
+
+        <!-- Create Election Tab -->
+        <div id="create-election-tab" class="tab-content">
+            <h2>Create New Election</h2>
+            <form id="createElectionForm" class="form-inline">
+                <div class="form-group">
+                    <label for="electionTitle">Title</label>
+                    <input type="text" id="electionTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="electionDescription">Description</label>
+                    <textarea id="electionDescription" rows="3" required></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="startDate">Start Date & Time</label>
+                        <input type="datetime-local" id="startDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="endDate">End Date & Time</label>
+                        <input type="datetime-local" id="endDate" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Create Election</button>
+                <div id="createElectionMessage" class="message"></div>
+            </form>
+        </div>
+
+        <!-- Candidates Tab -->
+        <div id="candidates-tab" class="tab-content">
+            <h2>Manage Candidates</h2>
+            
+            <div class="form-section">
+                <h3>Add Candidate</h3>
+                <form id="addCandidateForm" class="form-inline">
+                    <div class="form-group">
+                        <label for="electionSelect">Select Election</label>
+                        <select id="electionSelect" required></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="candidateName">Candidate Name</label>
+                        <input type="text" id="candidateName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="candidateParty">Party</label>
+                        <input type="text" id="candidateParty">
+                    </div>
+                    <div class="form-group">
+                        <label for="candidateDescription">Description</label>
+                        <textarea id="candidateDescription" rows="2"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Candidate</button>
+                    <div id="addCandidateMessage" class="message"></div>
+                </form>
+            </div>
+
+            <div id="candidatesList"></div>
+        </div>
+
+        <!-- Results Tab -->
+        <div id="results-tab" class="tab-content">
+            <h2>Election Results</h2>
+            <div class="form-group">
+                <label for="resultsElectionSelect">Select Election</label>
+                <select id="resultsElectionSelect" onchange="viewResults()"></select>
+            </div>
+            <div id="resultsDisplay"></div>
+        </div>
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

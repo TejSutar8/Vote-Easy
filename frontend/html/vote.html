@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote-Easy - Cast Vote</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-content">
+            <h2>🗳️ Vote-Easy</h2>
+            <div class="nav-right">
+                <button onclick="goBack()" class="btn btn-secondary">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="voting-container">
+            <h2 id="electionTitle"></h2>
+            <p id="electionDescription"></p>
+
+            <div class="voting-info">
+                <p><strong>⚠️ Important:</strong> You can only vote once. Your vote cannot be changed.</p>
+            </div>
+
+            <div id="candidatesList" class="candidates-grid"></div>
+
+            <div id="confirmSection" class="confirm-section" style="display: none;">
+                <h3>Confirm Your Vote</h3>
+                <p>You are voting for: <strong id="selectedCandidateName"></strong></p>
+                <button onclick="confirmVote()" class="btn btn-primary">Confirm Vote</button>
+                <button onclick="cancelVote()" class="btn btn-secondary">Cancel</button>
+            </div>
+
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/vote.js"></script>
+</body>
+</html>

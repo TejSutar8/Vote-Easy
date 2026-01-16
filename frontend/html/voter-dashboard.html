@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote-Easy - Voter Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-content">
+            <h2>🗳️ Vote-Easy - Voter Dashboard</h2>
+            <div class="nav-right">
+                <span id="voterName"></span>
+                <button onclick="logout()" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container dashboard">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('active-elections')">Active Elections</button>
+            <button class="tab-btn" onclick="showTab('my-votes')">My Votes</button>
+            <button class="tab-btn" onclick="showTab('results')">Results</button>
+        </div>
+
+        <!-- Active Elections Tab -->
+        <div id="active-elections-tab" class="tab-content active">
+            <h2>Active Elections</h2>
+            <div id="activeElectionsList"></div>
+        </div>
+
+        <!-- My Votes Tab -->
+        <div id="my-votes-tab" class="tab-content">
+            <h2>My Voting History</h2>
+            <div id="myVotesList"></div>
+        </div>
+
+        <!-- Results Tab -->
+        <div id="results-tab" class="tab-content">
+            <h2>Election Results</h2>
+            <div class="form-group">
+                <label for="resultsElectionSelect">Select Completed Election</label>
+                <select id="resultsElectionSelect" onchange="viewResults()"></select>
+            </div>
+            <div id="resultsDisplay"></div>
+        </div>
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/voter-dashboard.js"></script>
+</body>
+</html>
