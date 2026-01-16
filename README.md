@@ -326,9 +326,7 @@ _[Placeholder for results page screenshot]_
 
 ## 👥 Contributors
 
-- **[Your Name]** - Full Stack Development, Database Design, Analytics
-- **[Team Member 2]** - (If applicable)
-- **[Team Member 3]** - (If applicable)
+- **[Tej Sutar]** - Full Stack Development, Database Design, Analytics
 
 ---
 
