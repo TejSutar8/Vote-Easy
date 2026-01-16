@@ -25,11 +25,13 @@ public class VoteEasyApplication {
      */
     public static void main(String[] args) {
         SpringApplication.run(VoteEasyApplication.class, args);
-        System.out.println("\n" +
-            "==============================================\n" +
-            "   Vote-Easy Backend API Started Successfully\n" +
-            "   Server running at: http://localhost:8080/api\n" +
-            "==============================================\n"
+        System.out.println("""
+            
+            ==============================================
+               Vote-Easy Backend API Started Successfully
+               Server running at: http://localhost:8080/api
+            ==============================================
+            """
         );
     }
 
